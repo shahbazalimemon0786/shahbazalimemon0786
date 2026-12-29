@@ -1,4 +1,4 @@
-# Hi, I'm Shahbaz Ali Memon 👋
+# I'm Shahbaz Ali Memon 👋
 
 I'm a programming learner and future web developer. I enjoy solving problems, understanding logic and exploring new technology.
 
